@@ -1,5 +1,40 @@
+# Dependencies
+node_modules/
+.pnpm/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Environment variables
 .env
-.vercel
-__pycache__
-*.pyc
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Build artifacts
+*.tsbuildinfo
+.turbo/
+.vercel/
+.cache/
+.parcel-cache/
